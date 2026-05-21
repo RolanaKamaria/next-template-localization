@@ -1,0 +1,180 @@
+{
+  "nav": {
+    "login": "تسجيل الدخول",
+    "about": "من نحن",
+    "services": "الخدمات",
+    "contact": "اتصل بنا"
+  },
+  "hero": {
+    "badge": "قالب البداية الخاص بـ Next.js",
+    "title": "بناء أسرع باستخدام تقنيات حديثة",
+    "description": "قالب Next.js جاهز للإنتاج مع TypeScript و Tailwind CSS و shadcn/ui. كل ما تحتاجه لبدء مشروعك التالي.",
+    "getStarted": "ابدأ الآن",
+    "viewGithub": "عرض على GitHub"
+  },
+  "features": {
+    "title": "كل ما تحتاجه",
+    "description": "يتضمن هذا القالب جميع الأساسيات لبناء تطبيقات الويب الحديثة.",
+    "items": [
+      {
+        "title": "يدعم TypeScript",
+        "description": "مبني باستخدام TypeScript لسلامة النوع وتجربة مطور أفضل."
+      },
+      {
+        "title": "Tailwind CSS",
+        "description": "إطار عمل CSS يعتمد على الأدوات المساعدة للتطوير السريع للواجهة مع دعم الوضع المظلم."
+      },
+      {
+        "title": "مكونات shadcn/ui",
+        "description": "مكونات جميلة ويمكن الوصول إليها يمكنك نسخها وتخصيصها."
+      },
+      {
+        "title": "Next.js 16",
+        "description": "أحدث ميزات Next.js بما في ذلك App Router ومكونات الخادم والمزيد."
+      }
+    ]
+  },
+  "cta": {
+    "title": "هل أنت مستعد للبدء؟",
+    "description": "استنسخ هذا القالب وابدأ في بناء مشروعك التالي اليوم.",
+    "startBuilding": "ابدأ البناء",
+    "learnMore": "اعرف المزيد"
+  },
+  "footer": {
+    "product": "المنتج",
+    "features": "المميزات",
+    "pricing": "الأسعار",
+    "changelog": "سجل التغييرات",
+    "company": "الشركة",
+    "about": "من نحن",
+    "careers": "الوظائف",
+    "resources": "الموارد",
+    "documentation": "التوثيق",
+    "helpCenter": "مركز المساعدة",
+    "contact": "اتصل بنا",
+    "legal": "قانوني",
+    "privacy": "الخصوصية",
+    "terms": "الشروط",
+    "cookies": "ملفات تعريف الارتباط"
+  },
+  "auth": {
+    "login": {
+      "title": "تسجيل الدخول",
+      "description": "سجل الدخول للمتابعة إلى حسابك",
+      "email": "البريد الإلكتروني",
+      "password": "كلمة المرور",
+      "submit": "تسجيل الدخول",
+      "emailPlaceholder": "البريد الإلكتروني",
+      "passwordPlaceholder": "كلمة المرور",
+      "forgotPassword": "نسيت كلمة المرور؟",
+      "noAccountText": "ليس لديك حساب؟",
+      "createOne": "إنشاء حساب"
+    },
+    "register": {
+      "title": "إنشاء حساب",
+      "description": "أدخل بياناتك للبدء",
+      "fullName": "الاسم الكامل",
+      "email": "عنوان البريد الإلكتروني",
+      "password": "كلمة المرور",
+      "confirmPassword": "تأكيد كلمة المرور",
+      "submit": "إنشاء حساب",
+      "passwordsDoNotMatch": "كلمتا المرور غير متطابقتين",
+      "unexpectedError": "حدث خطأ غير متوقع.",
+      "fullNamePlaceholder": "الاسم الكامل",
+      "emailPlaceholder": "عنوان البريد الإلكتروني",
+      "passwordPlaceholder": "كلمة المرور",
+      "confirmPasswordPlaceholder": "تأكيد كلمة المرور",
+      "alreadyHaveAccount": "هل لديك حساب؟",
+      "logIn": "تسجيل الدخول",
+      "accountCreated": "تم إنشاء الحساب بنجاح! جارٍ إعادة التوجيه..."
+    }
+  },
+  "contact": {
+    "title": "اتصل بنا",
+    "description": "هل لديك سؤال أو تريد العمل معاً؟ يسعدنا سماع رأيك.",
+    "formTitle": "أرسل لنا رسالة",
+    "formDescription": "املأ النموذج أدناه وسنرد عليك في أقرب وقت ممكن.",
+    "firstName": "الاسم الأول",
+    "lastName": "اسم العائلة",
+    "email": "البريد الإلكتروني",
+    "message": "الرسالة",
+    "submit": "إرسال الرسالة",
+    "firstNamePlaceholder": "جون",
+    "lastNamePlaceholder": "دو",
+    "emailPlaceholder": "john@example.com",
+    "messagePlaceholder": "أخبرنا كيف يمكننا المساعدة...",
+    "emailLabel": "البريد الإلكتروني",
+    "emailValue": "hello@yourbrand.com",
+    "phoneLabel": "الهاتف",
+    "phoneValue": "+1 (555) 123-4567",
+    "officeLabel": "المكتب",
+    "officeValue": "123 شارع الابتكار\nسان فرانسيسكو، كاليفورنيا 94102"
+  },
+  "services": {
+    "title": "الخدمات",
+    "description": "تسعير بسيط وشفاف",
+    "subtitle": "اختر الخطة المناسبة لك. تشمل جميع الخطط تجربة مجانية لمدة 14 يوماً.",
+    "mostPopular": "الأكثر شعبية",
+    "getStarted": "ابدأ الآن",
+    "starter": {
+      "name": "المبتدئ",
+      "price": "$9",
+      "description": "مثالي للمشاريع الجانبية والتطبيقات الصغيرة.",
+      "features": [
+        "حتى 3 مشاريع",
+        "تحليلات أساسية",
+        "دعم عبر البريد الإلكتروني",
+        "1 جيجابايت تخزين"
+      ]
+    },
+    "pro": {
+      "name": "المحترف",
+      "price": "$29",
+      "description": "للأعمال الناشئة والفرق.",
+      "features": [
+        "مشاريع غير محدودة",
+        "تحليلات متقدمة",
+        "دعم أولوي",
+        "10 جيجابايت تخزين",
+        "نطاقات مخصصة",
+        "تعاون الفريق"
+      ],
+      "popular": true
+    },
+    "enterprise": {
+      "name": "المؤسسات",
+      "price": "$99",
+      "description": "للمؤسسات الكبيرة ذات الاحتياجات المخصصة.",
+      "features": [
+        "كل ما في المحترف",
+        "دعم مخصص",
+        "تخزين غير محدود",
+        "مصادقة SSO",
+        "تكاملات مخصصة",
+        "ضمان SLA"
+      ]
+    }
+  },
+  "about": {
+    "title": "من نحن",
+    "description": "نحن في مهمة لجعل تطوير الويب أسرع وأكثر متعة للجميع.",
+    "values": {
+      "community": {
+        "title": "المجتمع أولاً",
+        "description": "نبني للمجتمع ومع المجتمع."
+      },
+      "quality": {
+        "title": "التركيز على الجودة",
+        "description": "كل التفاصيل مهمة. نسعى للتميز في كل شيء."
+      },
+      "innovation": {
+        "title": "مدفوعون بالابتكار",
+        "description": "نستكشف دائماً أفكاراً جديدة وندفع الحدود."
+      }
+    }
+  },
+  "meta": {
+    "title": "إنشاء تطبيق Next",
+    "description": "تم إنشاؤه بواسطة create next app"
+  }
+}

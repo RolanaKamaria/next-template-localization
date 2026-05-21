@@ -1,0 +1,180 @@
+{
+  "nav": {
+    "login": "Log in",
+    "about": "About",
+    "services": "Services",
+    "contact": "Contact"
+  },
+  "hero": {
+    "badge": "Your Next.js Starter Template",
+    "title": "Build faster with a modern stack",
+    "description": "A production-ready Next.js template with TypeScript, Tailwind CSS, and shadcn/ui. Everything you need to start your next project.",
+    "getStarted": "Get Started",
+    "viewGithub": "View on GitHub"
+  },
+  "features": {
+    "title": "Everything you need",
+    "description": "This template includes all the essentials for building modern web applications.",
+    "items": [
+      {
+        "title": "TypeScript Ready",
+        "description": "Built with TypeScript for type safety and better developer experience."
+      },
+      {
+        "title": "Tailwind CSS",
+        "description": "Utility-first CSS framework for rapid UI development with dark mode support."
+      },
+      {
+        "title": "shadcn/ui Components",
+        "description": "Beautiful, accessible components that you can copy and customize."
+      },
+      {
+        "title": "Next.js 16",
+        "description": "The latest Next.js features including App Router, Server Components, and more."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Ready to get started?",
+    "description": "Clone this template and start building your next project today.",
+    "startBuilding": "Start Building",
+    "learnMore": "Learn More"
+  },
+  "footer": {
+    "product": "Product",
+    "features": "Features",
+    "pricing": "Pricing",
+    "changelog": "Changelog",
+    "company": "Company",
+    "about": "About",
+    "careers": "Careers",
+    "resources": "Resources",
+    "documentation": "Documentation",
+    "helpCenter": "Help Center",
+    "contact": "Contact",
+    "legal": "Legal",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "cookies": "Cookies"
+  },
+  "auth": {
+    "login": {
+      "title": "Sign in",
+      "description": "Sign in to continue to your account",
+      "email": "Email",
+      "password": "Password",
+      "submit": "Sign in",
+      "emailPlaceholder": "Email",
+      "passwordPlaceholder": "Password",
+      "forgotPassword": "Forgot password?",
+      "noAccountText": "Don’t have an account?",
+      "createOne": "Create one"
+    },
+    "register": {
+      "title": "Create account",
+      "description": "Enter your details to get started",
+      "fullName": "Full Name",
+      "email": "Email Address",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "submit": "Create account",
+      "passwordsDoNotMatch": "Passwords do not match",
+      "unexpectedError": "An unexpected error occurred.",
+      "fullNamePlaceholder": "Full Name",
+      "emailPlaceholder": "Email Address",
+      "passwordPlaceholder": "Password",
+      "confirmPasswordPlaceholder": "Confirm Password",
+      "alreadyHaveAccount": "Already have an account?",
+      "logIn": "Log In",
+      "accountCreated": "Account created successfully! Redirecting..."
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "description": "Have a question or want to work together? We'd love to hear from you.",
+    "formTitle": "Send us a message",
+    "formDescription": "Fill out the form below and we'll get back to you as soon as possible.",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "email": "Email",
+    "message": "Message",
+    "submit": "Send Message",
+    "firstNamePlaceholder": "John",
+    "lastNamePlaceholder": "Doe",
+    "emailPlaceholder": "john@example.com",
+    "messagePlaceholder": "Tell us how we can help...",
+    "emailLabel": "Email",
+    "emailValue": "hello@yourbrand.com",
+    "phoneLabel": "Phone",
+    "phoneValue": "+1 (555) 123-4567",
+    "officeLabel": "Office",
+    "officeValue": "123 Innovation Street\nSan Francisco, CA 94102"
+  },
+  "services": {
+    "title": "Services",
+    "description": "Simple, transparent pricing",
+    "subtitle": "Choose the plan that's right for you. All plans include a 14-day free trial.",
+    "mostPopular": "Most Popular",
+    "getStarted": "Get Started",
+    "starter": {
+      "name": "Starter",
+      "price": "$9",
+      "description": "Perfect for side projects and small apps.",
+      "features": [
+        "Up to 3 projects",
+        "Basic analytics",
+        "Email support",
+        "1GB storage"
+      ]
+    },
+    "pro": {
+      "name": "Pro",
+      "price": "$29",
+      "description": "For growing businesses and teams.",
+      "features": [
+        "Unlimited projects",
+        "Advanced analytics",
+        "Priority support",
+        "10GB storage",
+        "Custom domains",
+        "Team collaboration"
+      ],
+      "popular": true
+    },
+    "enterprise": {
+      "name": "Enterprise",
+      "price": "$99",
+      "description": "For large organizations with custom needs.",
+      "features": [
+        "Everything in Pro",
+        "Dedicated support",
+        "Unlimited storage",
+        "SSO authentication",
+        "Custom integrations",
+        "SLA guarantee"
+      ]
+    }
+  },
+  "about": {
+    "title": "About Us",
+    "description": "We're on a mission to make web development faster and more enjoyable for everyone.",
+    "values": {
+      "community": {
+        "title": "Community First",
+        "description": "We build for the community and with the community."
+      },
+      "quality": {
+        "title": "Focus on Quality",
+        "description": "Every detail matters. We strive for excellence in everything."
+      },
+      "innovation": {
+        "title": "Innovation Driven",
+        "description": "Always exploring new ideas and pushing boundaries."
+      }
+    }
+  },
+  "meta": {
+    "title": "Create Next App",
+    "description": "Generated by create next app"
+  }
+}
